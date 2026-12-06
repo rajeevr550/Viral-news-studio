@@ -44,7 +44,7 @@ jobs:
           INPUT_URL: ${{ github.event.inputs.live_app_url }}
           VAR_URL: ${{ vars.LIVE_APP_URL }}
         run: |
-          npm install --no-save @capacitor/core @capacitor/cli @capacitor/android
+          npm install --no-save --legacy-peer-deps @capacitor/core @capacitor/cli @capacitor/android
           LIVE_URL="${INPUT_URL:-$VAR_URL}"
           node -e '
             const fs = require("node:fs");
