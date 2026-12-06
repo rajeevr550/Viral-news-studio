@@ -1,0 +1,6 @@
+{
+  "name": "ViralNews Studio AI",
+  "description": "AI-powered Hindi & Hinglish news post generator, 3:4 broadcast news graphic card designer, and INR monetization planner for digital news creators.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
